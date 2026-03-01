@@ -1,0 +1,6 @@
+@CamAmWeatherService_HostAddress = http://localhost:5189
+
+GET {{CamAmWeatherService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
